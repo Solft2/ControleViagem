@@ -1,0 +1,9 @@
+Natal,Mossoro,T,280
+Mossoro,Natal,T,280
+Mossoro,Fortaleza,T,240
+Fortaleza,Mossoro,T,240
+Fortaleza,Sobral,T,220
+Sobral,Fortaleza,T,220
+sao paulo,Natal,T,2900
+sao paulo,Fortaleza,T,2950
+sao paulo,rio de janeiro,T,150
